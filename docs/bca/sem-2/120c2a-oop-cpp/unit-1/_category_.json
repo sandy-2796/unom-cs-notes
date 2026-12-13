@@ -1,0 +1,8 @@
+{
+  "label": "Unit 1: OOP Concepts & C++ Basics",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "OOP fundamentals, C++ program structure, tokens, data types, expressions, and control structures."
+  }
+}
