@@ -1,5 +1,5 @@
 // @ts-check
-import {themes as prismThemes} from 'prism-react-renderer';
+import { themes as prismThemes } from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -8,7 +8,10 @@ const config = {
   favicon: 'img/favicon.ico',
 
   future: {
-    v4: true,
+    v4: true, // keep this line if it is already in your file
+    experimental_faster: {
+      swcHtmlMinimizer: false,
+    },
   },
 
   url: 'https://unom-cs-notes.example.com',
