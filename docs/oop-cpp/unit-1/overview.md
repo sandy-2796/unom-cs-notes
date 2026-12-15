@@ -7,7 +7,7 @@ sidebar_position: 1
 
 # Unit 1: OOP Concepts & C++ Basics
 
-Welcome to **120C2A: Object-Oriented Programming using C++** (Unit 1).
+Welcome to **Object-Oriented Programming using C++** (Unit 1).
 
 ## Syllabus Topics
 

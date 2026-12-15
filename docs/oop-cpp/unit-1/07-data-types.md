@@ -59,7 +59,7 @@ flowchart TD
 | `double` | 8 | `1.7E-308` to `1.7E+308` | `double num2 = 9.98;` |
 
 :::note[16-bit Turbo C++ Note]
-On legacy 16-bit Turbo C++ compilers (often referenced in UNOM exams), `int` occupies **2 bytes** with a range of `-32,768` to `32,767`. On modern 32-bit/64-bit compilers, `int` is **4 bytes** (`-2,147,483,648` to `2,147,483,647`).
+On legacy 16-bit Turbo C++ compilers (often referenced in university exams), `int` occupies **2 bytes** with a range of `-32,768` to `32,767`. On modern 32-bit/64-bit compilers, `int` is **4 bytes** (`-2,147,483,648` to `2,147,483,647`).
 :::
 
 ### 6. Void (`void`) <span className="badge-2m">2 MARKS</span>

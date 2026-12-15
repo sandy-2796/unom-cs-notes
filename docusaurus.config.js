@@ -3,18 +3,18 @@ import { themes as prismThemes } from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'UNOM CS Notes',
-  tagline: 'Structured Lecture Notes for University of Madras BCA & B.Sc CS',
+  title: 'CSA Notes',
+  tagline: 'Structured Lecture Notes for Computer Science and Application',
   favicon: 'img/favicon.ico',
 
   future: {
-    v4: true, // keep this line if it is already in your file
-    experimental_faster: {
+    v4: true,
+    faster: {
       swcHtmlMinimizer: false,
     },
   },
 
-  url: 'https://unom-cs-notes.example.com',
+  url: 'https://csa-notes.example.com',
   baseUrl: '/',
 
   onBrokenLinks: 'throw',
@@ -70,9 +70,9 @@ const config = {
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: 'UNOM CS Notes',
+        title: 'CSA Notes',
         logo: {
-          alt: 'UNOM CS Notes Logo',
+          alt: 'CSA Notes Logo',
           src: 'img/logo.svg',
         },
         items: [
@@ -83,8 +83,8 @@ const config = {
             label: 'Lecture Notes',
           },
           {
-            to: '/bca/sem-2/120c2a-oop-cpp/unit-1/overview',
-            label: '120C2A: OOP in C++',
+            to: '/oop-cpp/unit-1/overview',
+            label: 'OOP in C++',
             position: 'left',
           },
         ],
@@ -101,12 +101,12 @@ const config = {
               },
               {
                 label: 'Unit 1: OOP Concepts & C++ Basics',
-                to: '/bca/sem-2/120c2a-oop-cpp/unit-1/overview',
+                to: '/oop-cpp/unit-1/overview',
               },
             ],
           },
         ],
-        copyright: `Copyright © 2026 UNOM CS Notes.`,
+        copyright: `Copyright © 2026 CSA Notes.`,
       },
       prism: {
         theme: prismThemes.github,
