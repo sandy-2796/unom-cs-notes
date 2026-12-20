@@ -130,3 +130,267 @@
   background-color: rgba(244, 63, 94, 0.18);
   border-color: rgba(244, 63, 94, 0.4);
 }
+
+/* OSI Encapsulation & Decapsulation Architectural Diagram */
+.osi-diagram-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 1.5rem 0;
+  padding: 0.25rem 0;
+}
+
+.osi-diagram {
+  min-width: 960px;
+  background-color: var(--ifm-background-surface-color);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 12px;
+  padding: 1.25rem;
+  color: var(--ifm-font-color-base);
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+
+.osi-header-row {
+  display: grid;
+  grid-template-columns: 1fr 140px 1fr;
+  gap: 1rem;
+  align-items: stretch;
+  margin-bottom: 1rem;
+}
+
+.osi-browser-card {
+  border: 1.5px solid var(--ifm-color-emphasis-300);
+  border-radius: 10px;
+  background-color: var(--ifm-background-color);
+  overflow: hidden;
+}
+
+.osi-browser-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.75rem;
+  background-color: var(--ifm-color-emphasis-100);
+  border-bottom: 1px solid var(--ifm-color-emphasis-300);
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.osi-browser-body {
+  padding: 0.65rem 0.85rem;
+}
+
+.osi-browser-msg {
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--ifm-color-primary);
+  margin-bottom: 0.2rem;
+}
+
+.osi-browser-sub {
+  font-size: 0.76rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.osi-browser-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.45rem;
+}
+
+.osi-mini-tag {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  background-color: var(--ifm-color-emphasis-100);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  color: var(--ifm-font-color-base);
+}
+
+.osi-header-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.osi-columns-header {
+  display: grid;
+  grid-template-columns: 1fr 140px 1fr;
+  gap: 1rem;
+  margin-bottom: 0.6rem;
+  text-align: center;
+}
+
+.osi-col-title {
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  background-color: var(--ifm-color-emphasis-100);
+  border: 1px solid var(--ifm-color-emphasis-300);
+}
+
+.osi-input-banner {
+  display: grid;
+  grid-template-columns: 1fr 140px 1fr;
+  gap: 1rem;
+  margin-bottom: 0.6rem;
+  align-items: center;
+}
+
+.osi-input-box {
+  text-align: center;
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  border: 1px dashed var(--ifm-color-primary);
+  font-weight: 600;
+  font-size: 0.8rem;
+  background-color: var(--ifm-background-color);
+}
+
+.osi-stack-row {
+  display: grid;
+  grid-template-columns: 1fr 140px 1fr;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 0.55rem;
+}
+
+.osi-layer-card {
+  display: grid;
+  grid-template-columns: 28px 132px 1fr;
+  gap: 0.55rem;
+  align-items: center;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  background-color: var(--ifm-background-color);
+}
+
+.osi-layer-card.receiver {
+  grid-template-columns: 1fr 132px 28px;
+}
+
+.osi-flow-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ifm-color-primary);
+  user-select: none;
+}
+
+.osi-layer-name {
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+.osi-pdu-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.osi-pdu-bar {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  border-radius: 5px;
+  overflow: hidden;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.osi-pdu-seg {
+  padding: 0.2rem 0.42rem;
+  border-right: 1px solid var(--ifm-color-emphasis-300);
+  background-color: var(--ifm-color-emphasis-100);
+  color: var(--ifm-font-color-base);
+  white-space: nowrap;
+}
+
+.osi-pdu-seg:last-child {
+  border-right: none;
+}
+
+.osi-pdu-seg.data {
+  background-color: var(--ifm-background-surface-color);
+  flex: 1;
+  text-align: center;
+}
+
+.osi-pdu-seg.hdr-http {
+  border-top: 2px solid #0ea5e9;
+}
+
+.osi-pdu-seg.hdr-tcp {
+  border-top: 2px solid #f59e0b;
+}
+
+.osi-pdu-seg.hdr-ip {
+  border-top: 2px solid #10b981;
+}
+
+.osi-pdu-seg.hdr-mac {
+  border-top: 2px solid #a855f7;
+}
+
+.osi-side-notes {
+  font-size: 0.71rem;
+  color: var(--ifm-color-emphasis-700);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.osi-mid-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--ifm-color-emphasis-700);
+  padding: 0.2rem;
+}
+
+.osi-bridge {
+  margin-top: 0.85rem;
+  padding: 0.65rem 1rem;
+  border-radius: 8px;
+  border: 1.5px solid var(--ifm-color-primary);
+  background-color: var(--ifm-background-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.osi-bridge-line {
+  flex: 1;
+  height: 2px;
+  background-color: var(--ifm-color-primary);
+  position: relative;
+}
+
+.osi-bridge-label {
+  white-space: nowrap;
+  color: var(--ifm-color-primary);
+}
