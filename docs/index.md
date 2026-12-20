@@ -19,3 +19,6 @@ Designed for fast revision, clear conceptual diagrams, and exam-oriented prepara
 
 - **OOP in C++**
   - [Unit 1: OOP Concepts & C++ Basics](./oop-cpp/unit-1/overview)
+- **Computer Networks**
+  - [OSI Model: Data Transfer (Encapsulation & Decapsulation)](./computer-networks/osi-model/osi-data-transfer)
+  - [OSI Model: 7 Layers Reference Table](./computer-networks/osi-model/osi-layers-summary)

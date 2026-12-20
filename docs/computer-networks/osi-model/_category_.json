@@ -1,0 +1,8 @@
+{
+  "label": "OSI Model",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "Data transfer through the 7 layers of the OSI model (encapsulation, decapsulation, and layer reference table)."
+  }
+}
