@@ -20,16 +20,22 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
 
     <div className="osi-header-row">
       <div className="osi-browser-card sender">
-        <div className="osi-browser-bar">http://facebook.com</div>
-        <div className="osi-browser-body">
-          <div className="osi-browser-msg">"Hey! How are you?"</div>
-          <div className="osi-browser-sub">Sending a Facebook message to a friend through the browser</div>
-          <div className="osi-browser-tags">
-            <span className="osi-mini-tag">Message / Data Transmission form</span>
-            <span className="osi-mini-tag">Data-message</span>
-            <span className="osi-mini-tag">HTTP Transmission done by</span>
+        <div className="osi-monitor-bezel">
+          <div className="osi-monitor-screen">
+            <div className="osi-browser-bar">http://facebook.com</div>
+            <div className="osi-browser-body">
+              <div className="osi-browser-msg">"Hey! How are you?"</div>
+              <div className="osi-browser-sub">Sending a Facebook message to a friend through the browser</div>
+              <div className="osi-browser-tags">
+                <span className="osi-mini-tag">Message / Data Transmission form</span>
+                <span className="osi-mini-tag">Data-message</span>
+                <span className="osi-mini-tag">HTTP Transmission done by</span>
+              </div>
+            </div>
           </div>
         </div>
+        <div className="osi-monitor-stand"></div>
+        <div className="osi-monitor-base"></div>
       </div>
 
       <div className="osi-header-center">
@@ -38,11 +44,17 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
       </div>
 
       <div className="osi-browser-card receiver">
-        <div className="osi-browser-bar">facebook</div>
-        <div className="osi-browser-body">
-          <div className="osi-browser-msg">"Hey! How are you?"</div>
-          <div className="osi-browser-sub">"What's up?" — Received in Browser</div>
+        <div className="osi-monitor-bezel">
+          <div className="osi-monitor-screen">
+            <div className="osi-browser-bar">facebook</div>
+            <div className="osi-browser-body">
+              <div className="osi-browser-msg">"Hey! How are you?"</div>
+              <div className="osi-browser-sub">"What's up?" — Received in Browser</div>
+            </div>
+          </div>
         </div>
+        <div className="osi-monitor-stand"></div>
+        <div className="osi-monitor-base"></div>
       </div>
     </div>
 
@@ -60,7 +72,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
         </div>
       </div>
       <div className="osi-center-cell" style={{gridRow: 1}}>
-        <span>Processed application · Data-message</span>
+        <strong>Processed application</strong>
       </div>
       <div className="osi-receiver-cell" style={{gridRow: 1}}>
         <div className="osi-layer-title"><span>Application Layer</span></div>
@@ -77,7 +89,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
         </div>
       </div>
       <div className="osi-center-cell" style={{gridRow: 2}}>
-        <span>HTML · Data Representation</span>
+        <strong>Data Recognition</strong>
       </div>
       <div className="osi-receiver-cell" style={{gridRow: 2}}>
         <div className="osi-layer-title"><span>Presentation Layer</span></div>
@@ -93,7 +105,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
         </div>
       </div>
       <div className="osi-center-cell" style={{gridRow: 3}}>
-        <span>APIs · Session Establishment</span>
+        <strong>Session Establishment</strong>
       </div>
       <div className="osi-receiver-cell" style={{gridRow: 3}}>
         <div className="osi-layer-title"><span>Session Layer</span></div>
@@ -111,7 +123,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
         </div>
       </div>
       <div className="osi-center-cell" style={{gridRow: 4}}>
-        <span>Segments · TCP · End-to-End Connection</span>
+        <strong>End-to-End Connection</strong>
       </div>
       <div className="osi-receiver-cell" style={{gridRow: 4}}>
         <div className="osi-layer-title">
@@ -135,7 +147,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
         </div>
       </div>
       <div className="osi-center-cell" style={{gridRow: 5}}>
-        <span>Packets · IPv4 · Logical address</span>
+        <strong>Logical address</strong>
       </div>
       <div className="osi-receiver-cell" style={{gridRow: 5}}>
         <div className="osi-layer-title">
@@ -161,7 +173,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
         </div>
       </div>
       <div className="osi-center-cell" style={{gridRow: 6}}>
-        <span>Frames · Ethernet · Physical address</span>
+        <strong>Physical address</strong>
       </div>
       <div className="osi-receiver-cell" style={{gridRow: 6}}>
         <div className="osi-layer-title">
@@ -184,7 +196,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
         </div>
       </div>
       <div className="osi-center-cell" style={{gridRow: 7}}>
-        <span>Bits · RS-232</span>
+        <strong>Signal transmission</strong>
       </div>
       <div className="osi-receiver-cell" style={{gridRow: 7}}>
         <div className="osi-layer-title">
@@ -202,12 +214,18 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
       </div>
     </div>
 
-    <div className="osi-bridge">
-      <span>Sender Physical Layer</span>
-      <span className="osi-bridge-line"></span>
-      <span className="osi-bridge-label">Signal Transmission: 11000110101... (bits ──► bits)</span>
-      <span className="osi-bridge-line"></span>
-      <span>Receiver Physical Layer</span>
+    <div className="osi-pipeline-wrap">
+      <div className="osi-pipe-flange"></div>
+      <div className="osi-pipe-body">
+        <span className="osi-pipe-endpoint">Sender Physical (Bits)</span>
+        <span className="osi-pipe-stream">
+          <span>──►</span>
+          <span>11000110101... (bits ──► bits)</span>
+          <span>──►</span>
+        </span>
+        <span className="osi-pipe-endpoint">Receiver Physical (Bits)</span>
+      </div>
+      <div className="osi-pipe-flange"></div>
     </div>
 
   </div>
@@ -215,15 +233,16 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
 
 ## Layer-by-Layer Flow Summary
 
-| Stage | Layer | Sender Box | Center Annotation | Receiver Box (PDU) |
-| :--- | :--- | :--- | :--- | :--- |
-| **7** | Application Layer | `[ Data ("Hey! How are you?") \| HTTP ]` | Processed application · Data-message | `[ HTTP \| Data ]` |
-| **6** | Presentation Layer | `[ Data ]` | HTML · Data Representation | `[ Data ]` |
-| **5** | Session Layer | `[ Data ]` | APIs · Session Establishment | `[ Data ]` |
-| **4** | Transport Layer | `[ Data \| HTTP \| TCP ]` | Segments · TCP · End-to-End Connection | `[ TCP \| HTTP \| Data ]` (`Segments`) |
-| **3** | Network Layer | `[ Data \| HTTP \| TCP \| IP ]` | Packets · IPv4 · Logical address | `[ IP \| TCP \| HTTP \| Data ]` (`Packets`) |
-| **2** | Data Link Layer | `[ Data \| HTTP \| TCP \| IP \| MAC ]` | Frames · Ethernet · Physical address | `[ MAC \| IP \| TCP \| HTTP \| Data ]` (`Frames`) |
-| **1** | Physical Layer | `[ 10100110101... ]` | Bits · RS-232 | `[ bits ]` (`Bits`) |
+| Stage | Stack Order | Layer | Sender Box | Function Label | Receiver Box (PDU) |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| **Sender (Top → Bottom)** | **7** | Application Layer | `[ Data ("Hey! How are you?") \| HTTP ]` | **Processed application** | `[ HTTP \| Data ]` |
+| | **6** | Presentation Layer | `[ Data ]` | **Data Recognition** | `[ Data ]` |
+| | **5** | Session Layer | `[ Data ]` | **Session Establishment** | `[ Data ]` |
+| | **4** | Transport Layer | `[ Data \| HTTP \| TCP ]` | **End-to-End Connection** | `[ TCP \| HTTP \| Data ]` (`Segments`) |
+| | **3** | Network Layer | `[ Data \| HTTP \| TCP \| IP ]` | **Logical address** | `[ IP \| TCP \| HTTP \| Data ]` (`Packets`) |
+| | **2** | Data Link Layer | `[ Data \| HTTP \| TCP \| IP \| MAC ]` | **Physical address** | `[ MAC \| IP \| TCP \| HTTP \| Data ]` (`Frames`) |
+| | **1** | Physical Layer | `[ 10100110101... ]` | **Signal transmission** | `[ bits ]` (`Bits`) |
+| **Receiver (Bottom → Top)** | **1 → 7** | Physical → Application | `11000110101...` (bits) | Strips headers in reverse order | Displayed in Browser (`"Hey! How are you?"`) |
 
 ---
 
@@ -233,7 +252,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
 - **Encapsulation (Sender):** Moves **top-to-bottom** (Layer 7 → Layer 1), appending protocol headers from `[ Data | HTTP ]` down to `[ Data | HTTP | TCP | IP | MAC ]` and converting to `10100110101...` (Bits).
 - **Decapsulation (Receiver):** Moves **bottom-to-top** (Layer 1 → Layer 7), stripping headers in reverse order (`MAC`, `IP`, `TCP`, `HTTP`) until the receiver browser displays `"Hey! How are you?"`.
 - **PDU Sequence:** **Data-message** (Layers 7–5) → **Segments** (Layer 4) → **Packets** (Layer 3) → **Frames** (Layer 2) → **Bits** (Layer 1).
-- **Addressing:** **Network Layer** uses logical addressing (`IPv4`), while **Data Link Layer** uses physical addressing (`MAC` / Ethernet).
-- **Signal Bridge:** Only the **Physical Layer** transmits raw signals across the medium: `Signal Transmission: 11000110101... (bits ──► bits)`.
+- **Addressing:** **Network Layer** handles **Logical address** (`IPv4`), while **Data Link Layer** handles **Physical address** (`MAC` / Ethernet).
+- **Signal Pipeline:** Only the **Physical Layer** transmits raw signals across the medium: `11000110101... (bits ──► bits)`.
 
 </details>
