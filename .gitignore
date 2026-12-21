@@ -22,3 +22,6 @@ yarn-error.log*
 # Raw source PDFs
 raw-pdfs/
 *.pdf
+
+# Local audit reports (never publish)
+AUDIT_REPORT.md

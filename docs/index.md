@@ -22,3 +22,8 @@ Designed for fast revision, clear conceptual diagrams, and exam-oriented prepara
 - **Computer Networks**
   - [OSI Model: Data Transfer (Encapsulation & Decapsulation)](./computer-networks/osi-model/osi-data-transfer)
   - [OSI Model: 7 Layers Reference Table](./computer-networks/osi-model/osi-layers-summary)
+- **Data Science**
+  - Unit 1: Introduction to Data Science *(coming soon)*
+  - Unit 2: Data Collection & Pre-Processing *(coming soon)*
+  - Unit 3: Exploratory Data Analytics *(coming soon)*
+  - Unit 4: Model Development *(coming soon)*
