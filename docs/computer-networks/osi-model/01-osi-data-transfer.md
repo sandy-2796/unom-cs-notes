@@ -64,7 +64,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
         <span className="osi-rail-arrow">↓</span>
       </div>
 
-      <div className="osi-sender-cell" style={{gridRow: 1}}>
+      <div className="osi-sender-cell osi-l7" style={{gridRow: 1}}>
         <div className="osi-layer-title"><span>Application Layer</span></div>
         <div className="osi-pdu-bar">
           <span className="osi-pdu-seg data">Data ("Hey! How are you?")</span>
@@ -74,7 +74,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
       <div className="osi-center-cell" style={{gridRow: 1}}>
         <strong>Processed application</strong>
       </div>
-      <div className="osi-receiver-cell" style={{gridRow: 1}}>
+      <div className="osi-receiver-cell osi-l7" style={{gridRow: 1}}>
         <div className="osi-layer-title"><span>Application Layer</span></div>
         <div className="osi-pdu-bar">
           <span className="osi-pdu-seg hdr-http">HTTP</span>
@@ -82,7 +82,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
         </div>
       </div>
 
-      <div className="osi-sender-cell" style={{gridRow: 2}}>
+      <div className="osi-sender-cell osi-l6" style={{gridRow: 2}}>
         <div className="osi-layer-title"><span>Presentation Layer</span></div>
         <div className="osi-pdu-bar">
           <span className="osi-pdu-seg data">Data</span>
@@ -91,14 +91,14 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
       <div className="osi-center-cell" style={{gridRow: 2}}>
         <strong>Data Recognition</strong>
       </div>
-      <div className="osi-receiver-cell" style={{gridRow: 2}}>
+      <div className="osi-receiver-cell osi-l6" style={{gridRow: 2}}>
         <div className="osi-layer-title"><span>Presentation Layer</span></div>
         <div className="osi-pdu-bar">
           <span className="osi-pdu-seg data">Data</span>
         </div>
       </div>
 
-      <div className="osi-sender-cell" style={{gridRow: 3}}>
+      <div className="osi-sender-cell osi-l5" style={{gridRow: 3}}>
         <div className="osi-layer-title"><span>Session Layer</span></div>
         <div className="osi-pdu-bar">
           <span className="osi-pdu-seg data">Data</span>
@@ -107,14 +107,14 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
       <div className="osi-center-cell" style={{gridRow: 3}}>
         <strong>Session Establishment</strong>
       </div>
-      <div className="osi-receiver-cell" style={{gridRow: 3}}>
+      <div className="osi-receiver-cell osi-l5" style={{gridRow: 3}}>
         <div className="osi-layer-title"><span>Session Layer</span></div>
         <div className="osi-pdu-bar">
           <span className="osi-pdu-seg data">Data</span>
         </div>
       </div>
 
-      <div className="osi-sender-cell" style={{gridRow: 4}}>
+      <div className="osi-sender-cell osi-l4" style={{gridRow: 4}}>
         <div className="osi-layer-title"><span>Transport Layer</span></div>
         <div className="osi-pdu-bar">
           <span className="osi-pdu-seg data">Data</span>
@@ -125,7 +125,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
       <div className="osi-center-cell" style={{gridRow: 4}}>
         <strong>End-to-End Connection</strong>
       </div>
-      <div className="osi-receiver-cell" style={{gridRow: 4}}>
+      <div className="osi-receiver-cell osi-l4" style={{gridRow: 4}}>
         <div className="osi-layer-title">
           <span>Transport Layer</span>
           <span className="osi-pdu-badge">Segments</span>
@@ -137,7 +137,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
         </div>
       </div>
 
-      <div className="osi-sender-cell" style={{gridRow: 5}}>
+      <div className="osi-sender-cell osi-l3" style={{gridRow: 5}}>
         <div className="osi-layer-title"><span>Network Layer</span></div>
         <div className="osi-pdu-bar">
           <span className="osi-pdu-seg data">Data</span>
@@ -149,7 +149,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
       <div className="osi-center-cell" style={{gridRow: 5}}>
         <strong>Logical address</strong>
       </div>
-      <div className="osi-receiver-cell" style={{gridRow: 5}}>
+      <div className="osi-receiver-cell osi-l3" style={{gridRow: 5}}>
         <div className="osi-layer-title">
           <span>Network Layer</span>
           <span className="osi-pdu-badge">Packets</span>
@@ -162,7 +162,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
         </div>
       </div>
 
-      <div className="osi-sender-cell" style={{gridRow: 6}}>
+      <div className="osi-sender-cell osi-l2" style={{gridRow: 6}}>
         <div className="osi-layer-title"><span>Data Link Layer</span></div>
         <div className="osi-pdu-bar">
           <span className="osi-pdu-seg data">Data</span>
@@ -175,7 +175,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
       <div className="osi-center-cell" style={{gridRow: 6}}>
         <strong>Physical address</strong>
       </div>
-      <div className="osi-receiver-cell" style={{gridRow: 6}}>
+      <div className="osi-receiver-cell osi-l2" style={{gridRow: 6}}>
         <div className="osi-layer-title">
           <span>Data Link Layer</span>
           <span className="osi-pdu-badge">Frames</span>
@@ -189,7 +189,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
         </div>
       </div>
 
-      <div className="osi-sender-cell" style={{gridRow: 7}}>
+      <div className="osi-sender-cell osi-l1" style={{gridRow: 7}}>
         <div className="osi-layer-title"><span>Physical Layer</span></div>
         <div className="osi-pdu-bar">
           <span className="osi-pdu-seg data">10100110101...</span>
@@ -198,7 +198,7 @@ description: "Step-by-step data transfer through the 7 OSI layers showing sender
       <div className="osi-center-cell" style={{gridRow: 7}}>
         <strong>Signal transmission</strong>
       </div>
-      <div className="osi-receiver-cell" style={{gridRow: 7}}>
+      <div className="osi-receiver-cell osi-l1" style={{gridRow: 7}}>
         <div className="osi-layer-title">
           <span>Physical Layer</span>
           <span className="osi-pdu-badge">Bits</span>
