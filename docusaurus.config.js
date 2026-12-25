@@ -40,7 +40,7 @@ const config = {
       tagName: 'meta',
       attributes: {
         name: 'google-site-verification',
-        content: '0dk9SQ6_X1XQoOwWvxZbFJVY4C3YzTReQR_KwHys1Sg',
+        content: 'jFaJRfV8szbbXngisNbAUoVT-XaVgG0uxl1tKCAzqgY',
       },
     },
   ],
