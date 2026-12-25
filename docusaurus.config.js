@@ -16,7 +16,7 @@ const config = {
     },
   },
 
-  url: 'https://csa-notes.example.com',
+  url: 'https://csa-notes.com',
   baseUrl: '/',
 
   onBrokenLinks: 'throw',
