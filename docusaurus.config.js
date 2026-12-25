@@ -35,6 +35,16 @@ const config = {
 
   clientModules: ['./src/clientModules/d3Transition.js'],
 
+  headTags: [
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'google-site-verification',
+        content: '0dk9SQ6_X1XQoOwWvxZbFJVY4C3YzTReQR_KwHys1Sg',
+      },
+    },
+  ],
+
   stylesheets: [
     {
       href: 'https://cdn.jsdelivr.net/npm/katex@0.16.47/dist/katex.min.css',
