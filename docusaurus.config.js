@@ -16,7 +16,7 @@ const config = {
     },
   },
 
-  url: 'https://csa-notes.com',
+  url: 'https://csa-notes.sarandsk2.workers.dev',
   baseUrl: '/',
 
   onBrokenLinks: 'throw',
